@@ -35,8 +35,8 @@ An Excel-based sales data analysis project focused on understanding sales perfor
 
 ## Project Files
 
-- `Regional_Sales_Analysis.xlsx` — Excel workbook containing the analysis.
-- `Dashboard_Preview.pdf` — Exported dashboard for quick viewing.
+- `Excel_Data_Analysts_Training.xlsx` — Excel workbook containing the analysis.
+- `Excel_Data_Analysts_Training.pdf` — Exported dashboard for quick viewing.
 
 ## Limitations
 
