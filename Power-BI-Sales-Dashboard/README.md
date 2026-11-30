@@ -1,12 +1,12 @@
 # Power BI – Sales Performance Dashboard
 
-## 📌 Project Overview
+##  Project Overview
 
 This project involves developing an interactive Sales Performance Dashboard using **Microsoft Power BI** to analyse an online sales order dataset.
 
 The objective is to explore business performance through different analytical dimensions, including regional sales, profitability, product categories, monthly trends, customer segments and payment preferences.
 
-## 🎯 Key Performance Indicators (KPIs)
+##  Key Performance Indicators (KPIs)
 
 The dashboard includes the following KPIs:
 
@@ -15,7 +15,7 @@ The dashboard includes the following KPIs:
 - **Customer Count:** Number of customers.
 - **Profit Margin:** Profit as a percentage of total sales.
 
-## 📊 Dashboard Features
+##  Dashboard Features
 
 ### 1. Monthly and Segment Analysis
 - Monthly sales trends.
@@ -37,7 +37,7 @@ The dashboard includes the following KPIs:
   - Cash on Delivery
   - Net Banking
 
-## 🔍 Key Insights
+##  Key Insights
 
 Based on the dashboard analysis:
 
@@ -46,7 +46,7 @@ Based on the dashboard analysis:
 - **Top Subcategories:** Smartphones and laptops were the strongest-performing subcategories within Technology, with their relative rankings varying across some regions.
 - **Payment Preferences:** UPI was the most commonly used payment method.
 
-## 🛠️ Tools and Skills Used
+##  Tools and Skills Used
 
 - Microsoft Power BI
 - Data Visualisation
@@ -55,12 +55,12 @@ Based on the dashboard analysis:
 - Sales and Profitability Analysis
 - Business Performance Analysis
 
-## 📁 Project Files
+##  Project Files
 
 - `Sales_Performance_Dashboard.pbix` – Power BI report file.
 - `Dashboard_Preview.png` – Dashboard screenshot.
 
-## 📚 Learning Outcomes
+##  Learning Outcomes
 
 Through this project, I gained practical experience in creating KPI cards, developing interactive reports, comparing business metrics and identifying patterns across different dimensions of sales data.
 
