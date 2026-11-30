@@ -57,8 +57,8 @@ Based on the dashboard analysis:
 
 ##  Project Files
 
-- `Sales_Performance_Dashboard.pbix` – Power BI report file.
-- `Dashboard_Preview.png` – Dashboard screenshot.
+- `Power BI Practice File.pbix` – Power BI report file.
+- `Power BI File Dashboard.png` – Dashboard screenshot.
 
 ##  Learning Outcomes
 
